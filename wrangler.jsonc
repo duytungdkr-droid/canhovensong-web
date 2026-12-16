@@ -1,0 +1,9 @@
+{
+  // Worker tinh "steep-term-d9f5" dang gan ten mien canhovensong.com
+  "name": "steep-term-d9f5",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  }
+}
