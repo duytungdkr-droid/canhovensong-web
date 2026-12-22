@@ -11,7 +11,7 @@
   {
    "file": "kien-thuc/index.html",
    "marker": "<!-- bai-moi -->",
-   "html": "<li><a href=\"../kien-thuc/metro-ben-thanh-thu-thiem/index.html\">Metro Bến Thành – Thủ Thiêm (metro số 2): 6 ga, lộ trình, tiến độ 12/2026</a></li>"
+   "html": "<li><a href=\"../kien-thuc/metro-ben-thanh-thu-thiem/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/metro-ben-thanh-thu-thiem.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Metro Bến Thành – Thủ Thiêm (metro số 2): 6 ga, lộ trình, tiến độ 12/2026Hạ tầng</b><small>Hạ tầng</small></span></a></li>"
   },
   {
    "file": "index.html",
