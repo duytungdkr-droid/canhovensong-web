@@ -302,11 +302,11 @@
 				h += row(s[0], s[1], f(amt), s[2] || (i === 0 ? '' : 'Đóng thêm'), cum);
 			});
 		} else {
-			$('ps-xl').textContent = 'Hỗ trợ lãi suất'; $('ps-x').textContent = '30 tháng';
+			$('ps-xl').textContent = 'Hỗ trợ lãi suất'; $('ps-x').textContent = Z.ht;
 			h += row('Ngày 10', 15, f(P * 0.15 - dep), 'Đủ 15% vốn tự có', 15);
-			h += row('Ký HĐMB', 70, f(P * 0.7), 'Ngân hàng giải ngân, chủ đầu tư trả lãi thay 30 tháng', 85, 'is-bank');
+			h += row('Ký HĐMB', 70, f(P * 0.7), 'Ngân hàng giải ngân, chủ đầu tư trả lãi thay ' + Z.ht, 85, 'is-bank');
 			h += row('Ngày 100', 10, f(P * 0.1), 'Vốn tự có', 95);
-			h += row(Z.key, 0, '', 'Nhận nhà ở, cho thuê. Bắt đầu trả ngân hàng khi hết 30 tháng hỗ trợ', null, 'is-key');
+			h += row(Z.key, 0, '', 'Nhận nhà ở, cho thuê. Bắt đầu trả ngân hàng khi hết hỗ trợ lãi (' + Z.ht + ')', null, 'is-key');
 			h += row('Khi nhận sổ', 5, f(P * 0.05), 'Đợt cuối', 100);
 		}
 		tl.innerHTML = h;
