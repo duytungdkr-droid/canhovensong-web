@@ -335,3 +335,23 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 		b.replaceWith(f);
 	});
 });
+
+/* Menu điện thoại: bấm tên nhóm để mở danh sách dự án */
+(function () {
+	var mq = window.matchMedia('(max-width:860px)');
+	var ps = document.querySelectorAll('.hd__nav .menu-item-has-children');
+	if (!ps.length) return;
+	document.documentElement.classList.add('js-menu');
+	ps.forEach(function (li) {
+		var a = li.querySelector('a');
+		var set = function (open) { li.classList.toggle('is-open', open); if (mq.matches) a.setAttribute('aria-expanded', open); else a.removeAttribute('aria-expanded'); };
+		set(false);
+		a.addEventListener('click', function (e) {
+			if (!mq.matches) return;
+			e.preventDefault(); e.stopImmediatePropagation();
+			var open = !li.classList.contains('is-open');
+			ps.forEach(function (o) { if (o !== li) { o.classList.remove('is-open'); o.querySelector('a').setAttribute('aria-expanded', 'false'); } });
+			set(open);
+		}, true);
+	});
+})();
