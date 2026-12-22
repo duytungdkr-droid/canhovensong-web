@@ -28,7 +28,7 @@
 	/* Nút bìa chọn sẵn dự án trong form cuối trang */
 	$$('[data-preset]').forEach(function (a) {
 		a.addEventListener('click', function () {
-			var sel = $('#form-f select[name=du_an]');
+			var sel = $('#form-f select');
 			if (sel) { sel.value = a.getAttribute('data-preset'); }
 		});
 	});
@@ -358,7 +358,7 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 
 /* 22/12/2026 · Đếm khách liên hệ. Dán mã đo GA4 (G-...) vào GA; để trống thì không tải gì của Google. */
 (function () {
-	var GA = '';
+	var GA = 'G-B8YTZ8PX64';
 	if (GA) {
 		var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; document.head.appendChild(s);
 		window.dataLayer = window.dataLayer || [];
@@ -381,8 +381,9 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 	});
 	document.addEventListener('submit', function (e) {
 		var f = e.target; if (!f.classList.contains('lead')) { return; }
-		var s = f.querySelector('[name=source]'), d = f.querySelector('[name=du_an]');
-		if (s) { s.value = location.pathname + ' | nguồn: ' + (get('ts_src') || 'không rõ'); }
+		var d = f.querySelector('select'), put = function (n, v) { var i = f.querySelector('[name="' + n + '"]'); if (i) { i.value = v; } };
+		put('Trang đăng ký', location.host + location.pathname); put('Kênh khách đến', get('ts_src') || 'không rõ');
+		if (d) { put('subject', 'Khách mới quan tâm ' + d.value + ' (canhovensong.com)'); }
 		set('ts_da', d ? d.value : ''); set('ts_gui', '1');
 	});
 	/* Chỉ tính là khách khi form gửi xong và quay về trang cảm ơn */
