@@ -7,6 +7,16 @@
    "file": "du-an/2c-thu-thiem/index.html",
    "marker": "<!-- bai-moi -->",
    "html": "<li><a href=\"../../kien-thuc/trung-tam-tai-chinh-quoc-te-thu-thiem/index.html\">Trung tâm tài chính quốc tế Thủ Thiêm: vị trí, tháp 99 tầng, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../kien-thuc/trung-tam-tai-chinh-quoc-te-thu-thiem/index.html\">Trung tâm tài chính quốc tế Thủ Thiêm: vị trí, tháp 99 tầng, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"kien-thuc/trung-tam-tai-chinh-quoc-te-thu-thiem/index.html\">Trung tâm tài chính quốc tế Thủ Thiêm: vị trí, tháp 99 tầng, tiến độ 12/2026</a></li>"
   }
  ]
 }

@@ -1451,3 +1451,10 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 	.js-menu .hd__nav .menu-item-has-children>.sub-menu{display:none}
 	.js-menu .hd__nav .menu-item-has-children.is-open>.sub-menu{display:block}
 }
+
+/* 22/12/2026: danh sách bài viết */
+.lk{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:0 32px}
+.lk li{border-bottom:1px solid rgba(60,50,40,.16)}
+.lk a{display:block;padding:14px 0;color:inherit;font-weight:500;line-height:1.45;text-decoration:none}
+.lk a:hover{text-decoration:underline}
+@media(min-width:900px){.lk{grid-template-columns:1fr 1fr}}

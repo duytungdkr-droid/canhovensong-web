@@ -1,0 +1,6 @@
+/wp-content/themes/tung-sun/assets/img/*
+  Cache-Control: public, max-age=604800
+/wp-content/themes/tung-sun/assets/video/*
+  Cache-Control: public, max-age=604800
+/wp-content/uploads/*
+  Cache-Control: public, max-age=604800
