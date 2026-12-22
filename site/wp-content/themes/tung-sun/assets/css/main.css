@@ -1458,3 +1458,16 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 .lk a{display:block;padding:14px 0;color:inherit;font-weight:500;line-height:1.45;text-decoration:none}
 .lk a:hover{text-decoration:underline}
 @media(min-width:900px){.lk{grid-template-columns:1fr 1fr}}
+
+/* Trang Kiến thức: thẻ bài viết */
+.kn .h2--sm{margin:44px 0 18px}
+.kn__g{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.kn__g a{display:block;height:100%;border-radius:var(--r);overflow:hidden;background:#fff;color:var(--ink);text-decoration:none;box-shadow:0 1px 0 var(--line)}
+.kn__g img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.kn__g span{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px;padding:16px 18px 20px}
+.kn__g b{font:600 17px/1.4 var(--sans)}
+.kn__g small{font-size:13px;font-weight:600;color:var(--amber-d)}
+.kn__g a:hover b{text-decoration:underline}
+@media(min-width:640px){.kn__g{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.kn__g{grid-template-columns:repeat(3,1fr)}}
+.bai-mua-nha{grid-column:1/-1;width:100%}

@@ -11,7 +11,7 @@
   {
    "file": "kien-thuc/index.html",
    "marker": "<!-- bai-moi -->",
-   "html": "<li><a href=\"../kien-thuc/quang-truong-trung-tam-thu-thiem/index.html\">Quảng trường trung tâm Thủ Thiêm: 11,9 ha, sức chứa, khi nào xong</a></li>"
+   "html": "<li><a href=\"../kien-thuc/quang-truong-trung-tam-thu-thiem/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/quang-truong-trung-tam-thu-thiem.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Quảng trường trung tâm Thủ Thiêm: 11,9 ha, sức chứa, khi nào xongQuy hoạch</b><small>Quy hoạch</small></span></a></li>"
   },
   {
    "file": "index.html",
