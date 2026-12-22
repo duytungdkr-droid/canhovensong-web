@@ -1442,3 +1442,12 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
  .htg,.g2{grid-template-columns:1fr}
 }
 .pjh--2c .pjh__shade{background:linear-gradient(0deg,rgba(61,53,46,.97) 0%,rgba(61,53,46,.9) 42%,rgba(61,53,46,.45) 68%,rgba(61,53,46,.2) 100%)}
+
+/* Menu điện thoại: gom dự án theo nhóm, bấm để mở */
+@media (max-width:860px){
+	.js-menu .hd__nav .menu-item-has-children>a{display:flex;justify-content:space-between;align-items:center}
+	.js-menu .hd__nav .menu-item-has-children>a::after{content:"";width:10px;height:10px;margin-right:6px;border-right:2px solid var(--amber-l);border-bottom:2px solid var(--amber-l);transform:rotate(45deg);transition:transform .2s}
+	.js-menu .hd__nav .menu-item-has-children.is-open>a::after{transform:rotate(-135deg)}
+	.js-menu .hd__nav .menu-item-has-children>.sub-menu{display:none}
+	.js-menu .hd__nav .menu-item-has-children.is-open>.sub-menu{display:block}
+}
