@@ -1470,3 +1470,4 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 .kn__g a:hover b{text-decoration:underline}
 @media(min-width:640px){.kn__g{grid-template-columns:1fr 1fr}}
 @media(min-width:1000px){.kn__g{grid-template-columns:repeat(3,1fr)}}
+.bai-mua-nha{grid-column:1/-1;width:100%}
