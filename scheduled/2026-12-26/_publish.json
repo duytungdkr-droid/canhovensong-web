@@ -7,6 +7,16 @@
    "file": "du-an/2c-thu-thiem/index.html",
    "marker": "<!-- bai-moi -->",
    "html": "<li><a href=\"../../kien-thuc/gia-can-ho-thu-thiem-2026/index.html\">Giá căn hộ Thủ Thiêm 12/2026: ngân sách 10, 20, 30 tỷ mua được gì</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../kien-thuc/gia-can-ho-thu-thiem-2026/index.html\">Giá căn hộ Thủ Thiêm 12/2026: ngân sách 10, 20, 30 tỷ mua được gì</a></li>"
+  },
+  {
+   "file": "index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"kien-thuc/gia-can-ho-thu-thiem-2026/index.html\">Giá căn hộ Thủ Thiêm 12/2026: ngân sách 10, 20, 30 tỷ mua được gì</a></li>"
   }
  ]
 }

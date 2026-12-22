@@ -355,3 +355,39 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 		}, true);
 	});
 })();
+
+/* 22/12/2026 · Đếm khách liên hệ. Dán mã đo GA4 (G-...) vào GA; để trống thì không tải gì của Google. */
+(function () {
+	var GA = '';
+	if (GA) {
+		var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; document.head.appendChild(s);
+		window.dataLayer = window.dataLayer || [];
+		window.gtag = function () { window.dataLayer.push(arguments); };
+		window.gtag('js', new Date()); window.gtag('config', GA);
+	}
+	var send = function (name, p) { if (window.gtag) { window.gtag('event', name, p || {}); } };
+	var get = function (k) { try { return sessionStorage.getItem(k) || ''; } catch (e) { return ''; } };
+	var set = function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} };
+	/* Nhớ nguồn khách vào web (utm, tên sale) để ghi kèm form */
+	if (!get('ts_src')) {
+		var u = new URLSearchParams(location.search), a = ['utm_source', 'utm_medium', 'utm_campaign', 'sale'].filter(function (k) { return u.get(k); }).map(function (k) { return k + '=' + u.get(k).slice(0, 60); });
+		var r = ''; try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+		set('ts_src', a.join(', ') || (r && r !== location.hostname ? r : 'vào thẳng'));
+	}
+	document.addEventListener('click', function (e) {
+		var l = e.target.closest && e.target.closest('a[href]'); if (!l) { return; }
+		if (/zalo\.me/.test(l.href)) { send('bam_zalo', { trang: location.pathname }); }
+		else if (/^tel:/.test(l.href)) { send('bam_goi', { trang: location.pathname }); }
+	});
+	document.addEventListener('submit', function (e) {
+		var f = e.target; if (!f.classList.contains('lead')) { return; }
+		var s = f.querySelector('[name=source]'), d = f.querySelector('[name=du_an]');
+		if (s) { s.value = location.pathname + ' | nguồn: ' + (get('ts_src') || 'không rõ'); }
+		set('ts_da', d ? d.value : ''); set('ts_gui', '1');
+	});
+	/* Chỉ tính là khách khi form gửi xong và quay về trang cảm ơn */
+	if (/^\/cam-on\//.test(location.pathname)) {
+		set('ts_pop', '1');
+		if (get('ts_gui')) { set('ts_gui', ''); send('generate_lead', { du_an: get('ts_da') }); }
+	}
+})();
