@@ -358,7 +358,7 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 
 /* 22/12/2026 · Đếm khách liên hệ. Dán mã đo GA4 (G-...) vào GA; để trống thì không tải gì của Google. */
 (function () {
-	var GA = '';
+	var GA = 'G-B8YTZ8PX64';
 	if (GA) {
 		var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; document.head.appendChild(s);
 		window.dataLayer = window.dataLayer || [];
