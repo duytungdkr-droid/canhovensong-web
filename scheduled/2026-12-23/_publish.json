@@ -1,0 +1,12 @@
+{
+ "sitemap": [
+  "/kien-thuc/khu-2c-thu-thiem-3-lo-dat/"
+ ],
+ "insert": [
+  {
+   "file": "du-an/2c-thu-thiem/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../../kien-thuc/khu-2c-thu-thiem-3-lo-dat/index.html\">Khu 2C Thủ Thiêm: 3 lô đất hơn 23.000 tỷ thanh toán cho Sun Group</a></li>"
+  }
+ ]
+}
