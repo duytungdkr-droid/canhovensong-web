@@ -1,0 +1,12 @@
+{
+ "sitemap": [
+  "/kien-thuc/quang-truong-trung-tam-thu-thiem/"
+ ],
+ "insert": [
+  {
+   "file": "du-an/2c-thu-thiem/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../../kien-thuc/quang-truong-trung-tam-thu-thiem/index.html\">Quảng trường trung tâm Thủ Thiêm: 11,9 ha, sức chứa, khi nào xong</a></li>"
+  }
+ ]
+}
