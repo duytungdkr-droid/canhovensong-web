@@ -1,0 +1,37 @@
+{
+ "sitemap": [
+  "/kien-thuc/can-ho-vung-tau-so-huu-lau-dai/"
+ ],
+ "insert": [
+  {
+   "file": "index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\">Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/can-ho-vung-tau-so-huu-lau-dai.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</b><small>Pháp lý</small></span></a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\">Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/beacon-tower/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../../kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\">Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/beachtro-tower/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../../kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\">Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/chinh-sach-ban-hang/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../../kien-thuc/can-ho-vung-tau-so-huu-lau-dai/index.html\">Căn hộ Vũng Tàu sở hữu lâu dài hay 50 năm: khác gì về sổ, giá, vay và hết hạn</a></li>"
+  }
+ ]
+}
