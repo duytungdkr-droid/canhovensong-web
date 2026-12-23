@@ -17,6 +17,16 @@
    "file": "index.html",
    "marker": "<!-- bai-moi -->",
    "html": "<li><a href=\"kien-thuc/quang-truong-trung-tam-thu-thiem/index.html\">Quảng trường trung tâm Thủ Thiêm: 11,9 ha, sức chứa, khi nào xong</a></li>"
+  },
+  {
+   "file": "kien-thuc/trung-tam-hanh-chinh-thu-thiem/index.html",
+   "marker": "<!-- doc-them -->",
+   "html": "<li><a href=\"../quang-truong-trung-tam-thu-thiem/index.html\">Quảng trường trung tâm Thủ Thiêm: quy mô, khi nào xong</a></li>"
+  },
+  {
+   "file": "kien-thuc/cau-di-bo-thu-thiem/index.html",
+   "marker": "<!-- doc-them -->",
+   "html": "<li><a href=\"../quang-truong-trung-tam-thu-thiem/index.html\">Quảng trường trung tâm Thủ Thiêm: quy mô, khi nào xong</a></li>"
   }
  ]
 }
