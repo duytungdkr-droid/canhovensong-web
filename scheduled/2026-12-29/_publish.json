@@ -1,0 +1,37 @@
+{
+ "sitemap": [
+  "/kien-thuc/cau-thu-thiem-5/"
+ ],
+ "insert": [
+  {
+   "file": "du-an/2c-thu-thiem/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../../kien-thuc/cau-thu-thiem-5/index.html\">Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"../kien-thuc/cau-thu-thiem-5/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/cau-thu-thiem-5.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</b><small>Hạ tầng</small></span></a></li>"
+  },
+  {
+   "file": "index.html",
+   "marker": "<!-- bai-moi -->",
+   "html": "<li><a href=\"kien-thuc/cau-thu-thiem-5/index.html\">Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "kien-thuc/cau-thu-thiem/index.html",
+   "marker": "<!-- doc-them -->",
+   "html": "<li><a href=\"../cau-thu-thiem-5/index.html\">Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "kien-thuc/khu-2c-thu-thiem-3-lo-dat/index.html",
+   "marker": "<!-- doc-them -->",
+   "html": "<li><a href=\"../cau-thu-thiem-5/index.html\">Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</a></li>"
+  },
+  {
+   "file": "kien-thuc/cau-di-bo-thu-thiem/index.html",
+   "marker": "<!-- doc-them -->",
+   "html": "<li><a href=\"../cau-thu-thiem-5/index.html\">Cầu Thủ Thiêm 5: vị trí, ai đề xuất, tiến độ 12/2026</a></li>"
+  }
+ ]
+}
