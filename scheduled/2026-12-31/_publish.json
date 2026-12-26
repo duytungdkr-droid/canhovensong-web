@@ -1,0 +1,27 @@
+{
+ "sitemap": [
+  "/kien-thuc/nha-pho-casa-blanca-city-kinh-doanh/"
+ ],
+ "insert": [
+  {
+   "file": "index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"kien-thuc/nha-pho-casa-blanca-city-kinh-doanh/index.html\">Nhà phố Casa Blanca City để kinh doanh, cho thuê: chọn Townhouse hay song lập đường C10</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../kien-thuc/nha-pho-casa-blanca-city-kinh-doanh/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/nha-pho-casa-blanca-city-kinh-doanh.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Nhà phố Casa Blanca City để kinh doanh, cho thuê: chọn Townhouse hay song lập đường C10</b><small>Nhà phố</small></span></a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../kien-thuc/nha-pho-casa-blanca-city-kinh-doanh/index.html\">Nhà phố Casa Blanca City để kinh doanh, cho thuê: chọn Townhouse hay song lập đường C10</a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/casa/index.html",
+   "marker": "<!-- casa-moi -->",
+   "html": "<li><a href=\"../../../kien-thuc/nha-pho-casa-blanca-city-kinh-doanh/index.html\">Nhà phố Casa Blanca City để kinh doanh, cho thuê: chọn Townhouse hay song lập đường C10</a></li>"
+  }
+ ]
+}
