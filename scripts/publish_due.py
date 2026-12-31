@@ -48,5 +48,7 @@ for d in sorted((root / "scheduled").iterdir()):
         update_shared(json.loads(cfg.read_text(encoding="utf-8")), day)
     shutil.rmtree(d)
     done.append(d.name)
+from toi_uu_html import run
+run()
 print("published:", ", ".join(done) or "none")
 sys.exit(0)
