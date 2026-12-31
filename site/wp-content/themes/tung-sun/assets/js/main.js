@@ -392,3 +392,11 @@ document.querySelectorAll('.lzv').forEach(function (b) {
 		if (get('ts_gui')) { set('ts_gui', ''); send('generate_lead', { du_an: get('ts_da') }); }
 	}
 })();
+
+/* Nút mũi tên cạnh Blanca City: mở các mục con, bấm tên thì vào trang dự án */
+document.querySelectorAll('.menu-group__t').forEach(function (b) {
+	b.addEventListener('click', function (e) {
+		e.stopPropagation();
+		b.setAttribute('aria-expanded', b.parentNode.classList.toggle('is-open'));
+	});
+});

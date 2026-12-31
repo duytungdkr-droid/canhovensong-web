@@ -1471,3 +1471,18 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 @media(min-width:640px){.kn__g{grid-template-columns:1fr 1fr}}
 @media(min-width:1000px){.kn__g{grid-template-columns:repeat(3,1fr)}}
 .bai-mua-nha{grid-column:1/-1;width:100%}
+
+/* 31/12/2026 · Menu chỉ hiện tên dự án, mục con của Blanca City nằm trong nhóm */
+.hd__nav .menu-group>a{padding-right:36px}
+.menu-group__t{position:absolute;right:6px;top:4px;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer}
+.menu-group__t::after{content:"";position:absolute;left:9px;top:11px;width:8px;height:8px;border-right:2px solid var(--amber-l);border-bottom:2px solid var(--amber-l);transform:rotate(-45deg)}
+.hd__nav .menu-group>.sub-menu{top:-9px;left:100%}
+@media(max-width:860px){
+	.hd__nav .menu-group>a{padding-right:60px}
+	.menu-group__t{right:0;top:0;width:56px;height:52px}
+	.menu-group__t::after{left:auto;right:7px;top:18px;width:10px;height:10px;transform:rotate(45deg);transition:transform .2s}
+	.menu-group.is-open>.menu-group__t::after{transform:rotate(-135deg);top:23px}
+	.hd__nav .menu-group>.sub-menu{display:none}
+	.hd__nav .menu-group.is-open>.sub-menu{display:block}
+	.hd__nav .menu-group>.sub-menu a{font-size:16px;color:rgba(255,255,255,.78)}
+}
