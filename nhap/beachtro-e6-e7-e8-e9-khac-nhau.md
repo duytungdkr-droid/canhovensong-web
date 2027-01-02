@@ -1,6 +1,7 @@
 ---
 slug: beachtro-e6-e7-e8-e9-khac-nhau
 ngay: 2027-01-23
+duyet: Tùng, 02/01/2027
 tu_khoa: Beachtro E6, E7, E8, E9
 tieu_de: Beachtro E6, E7, E8, E9 khác nhau gì? Nên chọn tòa nào
 mo_ta: So sánh Beachtro E6, E7, E8, E9 ở Blanca City: số tầng, số căn và thang máy mỗi tầng, hướng nắng, view Sun World, giá theo view, hoàn thiện hay thô.
