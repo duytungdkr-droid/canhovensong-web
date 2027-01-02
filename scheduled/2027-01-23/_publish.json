@@ -1,0 +1,37 @@
+{
+ "sitemap": [
+  "/kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/"
+ ],
+ "insert": [
+  {
+   "file": "index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\">Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</a></li>"
+  },
+  {
+   "file": "kien-thuc/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/beachtro-e6-e7-e8-e9-khac-nhau.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</b><small>So sánh</small></span></a></li>"
+  },
+  {
+   "file": "du-an/blanca-city/beachtro-tower/index.html",
+   "marker": "<!-- blanca-moi -->",
+   "html": "<li><a href=\"../../../kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\">Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</a></li>"
+  },
+  {
+   "file": "kien-thuc/beacon-hay-beachtro/index.html",
+   "marker": "<!-- lien-quan -->",
+   "html": "<li><a href=\"../../kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\">Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</a></li>"
+  },
+  {
+   "file": "kien-thuc/chon-view-blanca-city/index.html",
+   "marker": "<!-- lien-quan -->",
+   "html": "<li><a href=\"../../kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\">Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</a></li>"
+  },
+  {
+   "file": "kien-thuc/studio-hay-1pn-cho-thue-vung-tau/index.html",
+   "marker": "<!-- lien-quan -->",
+   "html": "<li><a href=\"../../kien-thuc/beachtro-e6-e7-e8-e9-khac-nhau/\">Beachtro E6, E7, E8, E9 khác nhau gì: số căn mỗi tầng, view, bàn giao từng tòa</a></li>"
+  }
+ ]
+}
