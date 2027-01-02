@@ -427,6 +427,7 @@ document.querySelectorAll('form.lead input[type=tel]').forEach(function (i) {
 	var b = document.createElement('button');
 	b.type = 'button'; b.className = 'bar__gia'; b.textContent = /2c-thu-thiem/.test(location.pathname) ? 'Nhận tin' : 'Bảng giá';
 	b.addEventListener('click', function () {
+		if (window.gtag) { window.gtag('event', 'bam_bang_gia', { trang: location.pathname }); }
 		if (f) { f.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
 		else if (!d.open) { d.showModal(); }
 	});
