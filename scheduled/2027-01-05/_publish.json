@@ -4,11 +4,6 @@
  ],
  "insert": [
   {
-   "file": "index.html",
-   "marker": "<!-- blanca-moi -->",
-   "html": "<li><a href=\"kien-thuc/noi-that-nha-tho-beachtro/index.html\">Nhà thô Beachtro làm nội thất hết bao nhiêu: Studio, 1PN+, 2PN+</a></li>"
-  },
-  {
    "file": "kien-thuc/index.html",
    "marker": "<!-- blanca-moi -->",
    "html": "<li><a href=\"../kien-thuc/noi-that-nha-tho-beachtro/index.html\"><img src=\"../wp-content/themes/tung-sun/assets/img/kt/noi-that-nha-tho-beachtro.webp\" alt=\"\" loading=\"lazy\" width=\"640\" height=\"400\"><span><b>Nhà thô Beachtro làm nội thất hết bao nhiêu: Studio, 1PN+, 2PN+</b><small>Nội thất</small></span></a></li>"

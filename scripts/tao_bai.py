@@ -185,11 +185,10 @@ def dung(a):
 
 
 def chen(a):
-    """Link dan ve bai moi: trang chu, trang gom Kien thuc, va cac trang trong 'chen'."""
+    """Link dan ve bai moi (trang chu chi giu 4 bai co anh, khong chen): trang gom Kien thuc, va cac trang trong 'chen'."""
     s, ten = a["slug"], html.escape(a["ten_link"])
     mk = "<!-- bai-moi -->" if a.get("cum") == "2c" else "<!-- blanca-moi -->"
-    out = [("index.html", mk, f'<li><a href="kien-thuc/{s}/">{ten}</a></li>'),
-           ("kien-thuc/index.html", mk, f'<li><a href="../kien-thuc/{s}/"><img src="../{IMG}kt/{s}.webp" alt="" loading="lazy" width="640" height="400"><span><b>{ten}</b><small>{html.escape(a["nhom"])}</small></span></a></li>')]
+    out = [("kien-thuc/index.html", mk, f'<li><a href="../kien-thuc/{s}/"><img src="../{IMG}kt/{s}.webp" alt="" loading="lazy" width="640" height="400"><span><b>{ten}</b><small>{html.escape(a["nhom"])}</small></span></a></li>')]
     for p in [x.strip().strip("/") for x in a["chen"].split(",")]:
         t = (SITE / p / "index.html").read_text(encoding="utf-8")
         m = next(x for x in ("<!-- lien-quan -->", "<!-- blanca-moi -->", "<!-- bai-moi -->") if x in t)

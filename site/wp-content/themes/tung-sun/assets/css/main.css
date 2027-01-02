@@ -271,7 +271,7 @@ a{color:inherit}
 .fld input,.fld select{width:100%;min-height:50px;padding:0 14px;border:1px solid #CFC6B8;border-radius:12px;font:16px var(--sans);background:#fff;color:var(--ink)}
 .fld input:focus,.fld select:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:transparent}
 .chk{display:flex;gap:10px;font-size:14px;color:var(--muted);align-items:flex-start}
-.chk input{margin-top:4px;width:18px;height:18px;accent-color:var(--amber-d)}
+.chk input{flex:0 0 24px;margin:0;width:24px;height:24px;accent-color:var(--amber-d)}
 .lead .btn{width:100%;min-height:54px;background:var(--coal);color:#fff}
 .lead .btn:hover{background:var(--amber);color:var(--coal)}
 
@@ -825,13 +825,13 @@ a.tc:hover .tc__media img{transform:scale(1.06)}
 	.pc__media--none{padding:0 10px 12px}
 	.pc__big{font-size:24px}
 	.pc__flag{left:6px;top:6px;padding:4px 7px;font-size:10px}
-	.pc__st{left:6px;right:auto;top:auto;bottom:6px;padding:4px 7px;font-size:10px}
+	.pc__st{left:6px;right:auto;top:auto;bottom:6px;padding:4px 7px;font-size:12px}
 	.pc__body{padding:12px 14px}
 	.pc__place{font-size:12px;margin-bottom:2px}
 	.pc__name{font-size:18px;margin-bottom:6px}
 	.pc__lead{display:none}
 	.pc__foot{padding-top:8px;align-items:center}
-	.pc__price span{font-size:11px}
+	.pc__price span{font-size:12px}
 	.pc__price b{font-size:17px}
 	.pc__open{padding:8px 12px;font-size:13px}
 }
@@ -934,7 +934,7 @@ a.tc:hover .tc__media img{transform:scale(1.06)}
 .fg__eb i{width:7px;height:7px;border-radius:50%;background:#b9b0a2}.fg__eb i.is-live{background:#3fa45f}
 .fg__name{margin:calc(10*var(--u)) 0 0;font-family:var(--serif);font-weight:500;font-size:clamp(34px,calc(74*var(--u)),80px);line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
 .fg__name a{color:inherit;text-decoration:none;display:block;opacity:calc(1 - var(--dip)*.8)}
-.fg__name em{display:block;font-style:italic;color:color-mix(in srgb,#8F4F12 calc((1 - var(--k2))*100%),#F0B06A)}
+.fg__name em{display:block;font-style:italic;color:color-mix(in srgb,#552804 calc((1 - var(--k2))*100%),#F0B06A)}
 .fg__dock{margin-top:auto;padding:0 16px calc(30*var(--u) + 8px);display:grid;justify-items:center;width:100%}
 .fg__dock>.fg__info{grid-row:1}.fg__dock>.fg__tabs{grid-row:2}.fg__dock>.fg__cap{grid-row:3}
 .fg__facts{list-style:none;margin:0 0 calc(14*var(--u) + 4px);padding:0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;opacity:calc(1 - var(--dip))}
@@ -1002,7 +1002,7 @@ a.tc:hover .tc__media img{transform:scale(1.06)}
   .fg[data-n="3"] .fg__tabs,.fg[data-n="2"] .fg__tabs{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:1fr}
   .fg[data-n="3"] .fg__tab{height:60px;padding:0 4px}
   .fg[data-n="3"] .fg__tab b{font-size:13.5px;white-space:normal;line-height:1.15;text-align:center}
-  .fg[data-n="3"] .fg__tab small{font-size:10.5px}
+  .fg[data-n="3"] .fg__tab small{font-size:12px;letter-spacing:-.01em;opacity:1}
 }
 
 /* ===== v0.8 · Trang dự án (Blanca City) ===== */
@@ -1010,7 +1010,7 @@ a.tc:hover .tc__media img{transform:scale(1.06)}
 .pjh__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
 .pjh__shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(61,53,46,.95) 0%,rgba(61,53,46,.7) 38%,rgba(61,53,46,.15) 70%,rgba(61,53,46,.35) 100%)}
 .pjh__in{position:relative;padding:140px 0 48px}
-.pjh__badge{display:inline-block;margin:0 0 16px;padding:7px 14px;border-radius:999px;background:rgba(217,138,46,.18);border:1px solid rgba(240,176,106,.5);color:var(--amber-l);font:600 13px/1 var(--sans)}
+.pjh__badge{display:inline-block;margin:0 0 16px;padding:7px 14px;border-radius:999px;background:rgba(61,53,46,.88);border:1px solid rgba(240,176,106,.5);color:var(--amber-l);font:600 13px/1 var(--sans)}
 .pjh__h{font:500 clamp(40px,6.4vw,84px)/1.02 var(--serif);margin:0 0 14px;letter-spacing:-.02em}
 .pjh__h em{color:var(--amber-l)}
 .pjh__lead{max-width:46ch;margin:0 0 22px;color:rgba(255,255,255,.85);font-size:17px}
@@ -1198,7 +1198,7 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 .pay__sum span{display:block;font-size:13px;color:rgba(255,255,255,.65);margin-bottom:6px}
 .pay__sum b{font:700 clamp(22px,2.4vw,30px)/1.1 var(--sans);color:#fff}
 .pay__sum .is-key{background:var(--amber);border-color:var(--amber)}
-.pay__sum .is-key span{color:rgba(61,53,46,.75)}
+.pay__sum .is-key span{color:#2B241E}
 .pay__sum .is-key b{color:var(--coal)}
 .pay__tl{list-style:none;margin:0;padding:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line-l)}
 .pay__s{display:grid;grid-template-columns:170px 190px 1fr 200px;gap:12px;align-items:center;padding:14px 18px;border-top:1px solid var(--line-l);background:rgba(255,255,255,.02)}
@@ -1486,3 +1486,23 @@ body.has-pjn .hd{transform:translateY(-120%);transition:transform .3s}
 	.hd__nav .menu-group.is-open>.sub-menu{display:block}
 	.hd__nav .menu-group>.sub-menu a{font-size:16px;color:rgba(255,255,255,.78)}
 }
+
+/* 02/01/2027 · rà lỗi điện thoại: nút bảng giá, chú thích dưới ảnh, 4 bài ở trang chủ */
+#form-f{scroll-margin-top:96px}
+.bar__gia{background:#fff;color:var(--coal);border:0;font:600 16px var(--sans);border-radius:999px;min-height:50px;padding:0;cursor:pointer}
+@media (max-width:900px){.bar.has-gia{grid-template-columns:1fr 1.25fr 1fr}}
+@media (max-width:600px){
+	.pjg__i{background:none;border-radius:0;overflow:visible;text-align:left;display:flex;flex-direction:column}
+	.pjg__i img{height:auto;border-radius:var(--r)}
+	.pjg__i span{position:static;background:none;color:var(--ink);font:500 14px/1.35 var(--sans);padding:8px 2px 0;border-radius:0}
+}
+.kn__more{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin:28px 0 0}
+@media(min-width:1000px){.kn__g--4{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:639px){
+	.kn__g--4{gap:12px}
+	.kn__g--4 a{display:grid;grid-template-columns:118px 1fr}
+	.kn__g--4 img{height:100%;min-height:118px;aspect-ratio:auto}
+	.kn__g--4 span{padding:12px 14px;gap:5px}
+	.kn__g--4 b{font-size:15px}
+}
+@media(max-width:600px){.fg__pl{display:none}.fg[data-n="3"] .fg__tab small{font-size:13px}.fg__tab small::first-letter{text-transform:uppercase}}

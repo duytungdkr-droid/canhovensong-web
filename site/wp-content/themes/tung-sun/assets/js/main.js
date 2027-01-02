@@ -256,8 +256,14 @@
 	if (!d || !d.showModal) { return; }
 	var k = 'ts_pop', shown = false;
 	try { if (sessionStorage.getItem(k) || /dang-ky=ok/.test(location.search)) { return; } } catch (e) {}
+	/* Khách đang gõ hoặc đã điền dở một form thì không bật bảng che mất */
+	var dangDien = function () {
+		var a = document.activeElement;
+		return !!(a && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)) || Array.prototype.some.call(document.querySelectorAll('form.lead input[required]:not([type=checkbox])'), function (i) { return i.value.trim() !== ''; });
+	};
 	var open = function () {
 		if (shown || document.querySelector('dialog[open]')) { return; }
+		if (dangDien()) { setTimeout(open, 30000); return; }
 		shown = true; try { sessionStorage.setItem(k, '1'); } catch (e) {}
 		d.showModal();
 	};
@@ -400,3 +406,29 @@ document.querySelectorAll('.menu-group__t').forEach(function (b) {
 		b.setAttribute('aria-expanded', b.parentNode.classList.toggle('is-open'));
 	});
 });
+
+/* Số điện thoại: nhận mọi cách viết (gạch, ngoặc, +84), báo bằng tiếng Việt khi thiếu số */
+document.querySelectorAll('form.lead input[type=tel]').forEach(function (i) {
+	var xem = function () {
+		var v = i.value.trim(), so = v.replace(/\D/g, '');
+		if (/^(\+|00)?84/.test(v.replace(/[^\d+]/g, '')) && so.length > 10) { so = '0' + so.replace(/^(00)?84/, '').replace(/^0/, ''); }
+		var nuocNgoai = /^(\+|00)(?!84)/.test(v.replace(/[^\d+]/g, '')) && so.length >= 9;
+		i.setCustomValidity(!v || nuocNgoai || /^0\d{9,10}$/.test(so) ? '' : 'Số điện thoại chưa đúng, anh chị kiểm tra lại giúp (ví dụ 0902 638 743).');
+	};
+	i.addEventListener('input', xem);
+	i.addEventListener('change', xem);
+	xem();
+});
+
+/* Thanh dưới trên điện thoại: thêm nút Bảng giá. Trang có form thì cuộn tới form, không có thì mở bảng đăng ký */
+(function () {
+	var bar = document.querySelector('.bar'), f = document.getElementById('form-f'), d = document.getElementById('pop');
+	if (!bar || !(f || (d && d.showModal))) { return; }
+	var b = document.createElement('button');
+	b.type = 'button'; b.className = 'bar__gia'; b.textContent = /2c-thu-thiem/.test(location.pathname) ? 'Nhận tin' : 'Bảng giá';
+	b.addEventListener('click', function () {
+		if (f) { f.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
+		else if (!d.open) { d.showModal(); }
+	});
+	bar.insertBefore(b, bar.children[1]); bar.classList.add('has-gia');
+})();
